@@ -1,0 +1,13 @@
+sku_id,category,product_name,list_price_gsv
+SKU_01,Snacks,Product 01,3.0
+SKU_02,Snacks,Product 02,5.3
+SKU_03,Snacks,Product 03,4.43
+SKU_04,Snacks,Product 04,3.89
+SKU_05,Confectionery,Product 05,2.12
+SKU_06,Confectionery,Product 06,2.12
+SKU_07,Confectionery,Product 07,1.73
+SKU_08,Confectionery,Product 08,4.96
+SKU_09,Beverages,Product 09,3.9
+SKU_10,Beverages,Product 10,4.33
+SKU_11,Beverages,Product 11,1.58
+SKU_12,Beverages,Product 12,5.38

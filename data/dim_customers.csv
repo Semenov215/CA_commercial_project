@@ -1,0 +1,4 @@
+customer_id,customer_name,channel,retro_bonus_pct,retro_threshold_pct
+KA_01,Alpha Retail,Hypermarket,0.04,1.0
+KA_02,Beta Market,Supermarket,0.03,1.0
+KA_03,Gamma Hyper,Discounter,0.05,0.98

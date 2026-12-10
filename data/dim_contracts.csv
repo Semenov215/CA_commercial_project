@@ -1,0 +1,4 @@
+promo_id,customer_id,sku_id,start_period,end_period,on_invoice_disc_pct
+PR_01,KA_01,SKU_01,P08,P10,0.1
+PR_02,KA_02,SKU_01,P08,P09,0.15
+PR_03,KA_03,SKU_05,P09,P10,0.12
